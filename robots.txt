@@ -1,3 +1,8 @@
 User-agent: *
 Allow: /
+# Службові адреси (пошук відділень Нової пошти, відправка замовлення, онлайн-консультант) — це не сторінки,
+# Google сканував їх і бачив помилки. Сторінка /order.html лишається доступною.
+Disallow: /np/
+Disallow: /order$
+Disallow: /api/
 Sitemap: https://medotsvit.com.ua/sitemap.xml
