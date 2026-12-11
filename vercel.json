@@ -12,5 +12,11 @@
       "source": "/np/warehouses",
       "destination": "https://medok-proxy.veter010709.workers.dev/np/warehouses"
     }
-  ]
+  ],
+  "functions": {
+    "api/chat.js": {
+      "includeFiles": "products.js",
+      "maxDuration": 30
+    }
+  }
 }

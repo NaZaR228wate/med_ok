@@ -1,0 +1,6 @@
+{
+  "name": "med-ok",
+  "private": true,
+  "type": "module",
+  "description": "Сайт пасіки: статичні сторінки + функція онлайн-консультанта (api/chat.js) на Vercel. Залежностей немає."
+}
