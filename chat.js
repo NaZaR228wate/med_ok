@@ -17,7 +17,7 @@
 
     const css = document.createElement('link');
     css.rel = 'stylesheet';
-    css.href = 'chat.css?v=1';
+    css.href = 'chat.css?v=2';
     document.head.append(css);
 
     const el = (tag, props, ...children) => {
