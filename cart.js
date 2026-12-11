@@ -334,7 +334,7 @@ function renderCart() {
     body.innerHTML = items.map((item, index) => {
         const product = catalog?.getProduct(item.productId);
         const name = product?.fullName || item.type;
-        const image = product?.image || 'assets/medok-wordmark.png';
+        const image = product?.image || 'assets/medotsvit-logo.png';
         return `
             <article class="cart-item" data-cart-index="${index}">
                 <img class="cart-item-image" src="${escapeHTML(image)}" alt="" width="82" height="92">

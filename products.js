@@ -1,7 +1,7 @@
 (function () {
     'use strict';
 
-    const SITE_URL = 'https://medok.ink';
+    const SITE_URL = 'https://medotsvit.com.ua';
 
     const products = [
         {
@@ -11,7 +11,7 @@
             sku: 'honey-mixed-01',
             inStock: true,
             image: 'assets/prod-mixed.webp',
-            alt: 'Банка меду різнотрав’я з сімейної пасіки Medok',
+            alt: 'Банка меду різнотрав’я з сімейної пасіки «Медоцвіт»',
             description: 'Квітковий букет із лугів і гаїв Бориспільського району. Збалансований універсальний смак.',
             bullets: ['Квітковий букет із лугів і гаїв', 'Збалансований смак, універсальний'],
             prices: { '0.5': 150, '1': 299, '3': 897 }
@@ -23,7 +23,7 @@
             sku: 'honey-linden-02',
             inStock: true,
             image: 'assets/prod-linden.webp',
-            alt: 'Банка липового меду Medok',
+            alt: 'Банка липового меду «Медоцвіт»',
             description: 'Запашний аромат квітів липи та теплий смак. Добре пасує до чаю й сніданку.',
             bullets: ['Виразний аромат квітів липи', 'Теплий смак до чаю та сніданку'],
             prices: { '0.5': 200, '1': 399, '3': 1197 }
@@ -35,7 +35,7 @@
             sku: 'honey-acacia-03',
             inStock: true,
             image: 'assets/prod-acacia.webp',
-            alt: 'Банка акацієвого меду Medok',
+            alt: 'Банка акацієвого меду «Медоцвіт»',
             description: 'Ніжний акацієвий мед, який довго залишається рідким і добре смакує з чаєм.',
             bullets: ['Довго лишається рідким', 'Ніжний смак для щоденного чаю'],
             prices: { '0.5': 275, '1': 549, '3': 1647 }
@@ -47,7 +47,7 @@
             sku: 'honey-sun-04',
             inStock: false,
             image: 'assets/prod-sunflower.webp',
-            alt: 'Банка соняшникового меду Medok',
+            alt: 'Банка соняшникового меду «Медоцвіт»',
             description: 'Насичений смак і швидка кристалізація. Добре підходить до тостів і випічки.',
             bullets: ['Виразний смак, швидка кристалізація', 'Добре смакує з тостами й випічкою'],
             prices: {}
@@ -141,7 +141,7 @@
         return {
             '@context': 'https://schema.org',
             '@type': 'ItemList',
-            name: 'Натуральний мед з пасіки Medok',
+            name: 'Натуральний мед з пасіки «Медоцвіт»',
             description: 'Свіжі сорти меду з сімейної пасіки в Бориспільському районі.',
             itemListElement: eligibleProducts.map((product, index) => ({
                 '@type': 'ListItem',
@@ -151,7 +151,7 @@
                     name: product.fullName,
                     image: `${SITE_URL}/${product.image}`,
                     description: product.description,
-                    brand: { '@type': 'Brand', name: 'Medok' },
+                    brand: { '@type': 'Brand', name: 'Медоцвіт' },
                     sku: product.sku,
                     offers: productOfferJsonLd(product)
                 }

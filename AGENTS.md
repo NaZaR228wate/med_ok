@@ -2,7 +2,7 @@
 
 ## Mission and Creative Authority
 
-This repository is a cloned test copy of Medok.ink. The standing mission is to create the best possible animated premium honey-selling website: warm, natural, unmistakably Ukrainian, trustworthy, modern, polished, memorable, and conversion-focused.
+This repository powers Медоцвіт (medotsvit.com.ua), the family apiary formerly called Medok (medok.ink, now redirected). The standing mission is to create the best possible animated premium honey-selling website: warm, natural, unmistakably Ukrainian, trustworthy, modern, polished, memorable, and conversion-focused.
 
 You have broad authority to redesign it. You may replace layouts, components, copy, information architecture, styling, imagery, and motion; remove weak sections; add stronger sections; and reorganize files. Preserve the commercial purpose, truthful product data, functional ordering, and a runnable deployment. Do not preserve weak design merely because it already exists.
 

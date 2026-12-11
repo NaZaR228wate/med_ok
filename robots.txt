@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://medok.ink/sitemap.xml
+Sitemap: https://medotsvit.com.ua/sitemap.xml
