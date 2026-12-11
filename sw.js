@@ -1,10 +1,10 @@
 // sw.js
-const CACHE_NAME = 'medok-v20';
+const CACHE_NAME = 'medok-v21';
 const ASSETS_TO_CACHE = [
   './styles.css',
   './app.js',
   './order.js',
-  './assets/medok-wordmark.png',
+  './assets/medotsvit-logo.png',
   './assets/hero-acacia.webp'
 ];
 

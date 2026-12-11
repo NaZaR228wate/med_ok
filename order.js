@@ -42,7 +42,7 @@
             const product = catalog?.getProduct(item.productId);
             return `
                 <article class="order-summary-item">
-                    <img src="${product?.image || 'assets/medok-wordmark.png'}" alt="" width="58" height="64">
+                    <img src="${product?.image || 'assets/medotsvit-logo.png'}" alt="" width="58" height="64">
                     <div>
                         <h3>${product?.fullName || item.type}</h3>
                         <p>${formatVolume(item.qty)} · ${item.count} шт. · ${formatUAH(item.price)} за банку</p>
